@@ -1,0 +1,56 @@
+Desert:
+  basic_chance: 0.050
+  habitability: 0.55
+  color: "#FFA500"
+Desert Mountain:
+  basic_chance: 0.010
+  habitability: 0.55
+  color: "#202122"
+Drylands:
+  basic_chance: 0.075
+  habitability: 0.61
+  color: "#FF1493"
+Farmland:
+  basic_chance: 0.050
+  habitability: 0.96
+  color: "#FF0000"
+Floodplains:
+  basic_chance: 0.030
+  habitability: 0.84
+  color: "#0000FF"
+Forest:
+  basic_chance: 0.120
+  habitability: 0.73
+  color: "#008000"
+Hills:
+  basic_chance: 0.100
+  habitability: 0.73
+  color: "#800000"
+Jungle:
+  basic_chance: 0.080
+  habitability: 0.67
+  color: "#004400"
+Mountain:
+  basic_chance: 0.100
+  habitability: 0.44
+  color: "#808080"
+Oasis:
+  basic_chance: 0.010
+  habitability: 0.78
+  color: "#1E90FF"
+Plains:
+  basic_chance: 0.150
+  habitability: 0.78
+  color: "#E9967A"
+Steppe:
+  basic_chance: 0.075
+  habitability: 0.61
+  color: "#808000"
+Taiga:
+  basic_chance: 0.050
+  habitability: 0.61
+  color: "#8FBC8F"
+Wetland:
+  basic_chance: 0.030
+  habitability: 0.67
+  color: "#00BFFF"
